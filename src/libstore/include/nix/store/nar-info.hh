@@ -46,3 +46,5 @@ struct NarInfo : ValidPathInfo
 };
 
 } // namespace nix
+
+JSON_IMPL(nix::NarInfo)

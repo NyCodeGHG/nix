@@ -532,3 +532,6 @@ void writeDerivation(Sink & out, const StoreDirConfig & store, const BasicDeriva
 std::string hashPlaceholder(const OutputNameView outputName);
 
 } // namespace nix
+
+JSON_IMPL(nix::DerivationOutput)
+JSON_IMPL(nix::Derivation)

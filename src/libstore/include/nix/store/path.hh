@@ -4,6 +4,7 @@
 #include <string_view>
 
 #include "nix/util/types.hh"
+#include "nix/util/json-impls.hh"
 
 namespace nix {
 
@@ -101,3 +102,5 @@ struct hash<nix::StorePath>
 };
 
 } // namespace std
+
+JSON_IMPL(nix::StorePath)
